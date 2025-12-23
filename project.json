@@ -1,0 +1,493 @@
+[
+  {
+    "id": 1,
+    "title": "Apple MacBook Pro 16",
+    "price": 2499.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/apple-macbook-pro-16-silver-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/apple-macbook-pro-16-silver-3.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/apple-macbook-pro-16-silver-4-180x206.jpg"
+    ],
+    "category": {
+      "name": "Laptop"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Apple iPhone 13",
+    "price": 599.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/apple-iphone-13-pink-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/apple-iphone-13-pink-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/apple-iphone-13-pink-3.jpg"
+    ],
+    "category": {
+      "name": "Phone"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Asus GeForce GTX 1660 Ti TUF",
+    "price": 269.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/asus-geforce-gtx-1660-ti-tuf-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/asus-geforce-gtx-1660-ti-tuf-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/asus-geforce-gtx-1660-ti-tuf-3.jpg"
+    ],
+    "category": {
+      "name": "Hardware"
+    }
+  },
+ {
+    "id": 4,
+    "title": "Jabra Elite 45h",
+    "price": 100.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/jabra-elite-45h-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/jabra-elite-45h-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/jabra-elite-45h-3.jpg"
+    ],
+    "category": {
+      "name": "Headset"
+    }
+  },
+  {
+    "id": 5,
+    "title": "ASUS Vivobook 13",
+    "price": 600.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/asus-vivobook-13-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/asus-vivobook-13-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/asus-vivobook-13-3.jpg"
+    ],
+    "category": {
+      "name": "Tablet"
+    }
+  },
+  {
+    "id": 6,
+    "title": "Apple iPad Air Wi-Fi + Cellular",
+    "price": 799.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/apple-ipad-air-space-gray-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/apple-ipad-air-space-gray-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/apple-ipad-air-space-gray-4.jpg"
+    ],
+    "category": {
+      "name": "Tablet"
+    }
+  },
+{
+    "id": 7,
+    "title": "Apple iPad Air Wi-Fi + Cellular",
+    "price": 799.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/apple-ipad-pro-silver-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/apple-ipad-pro-silver-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/apple-ipad-pro-silver-3.jpg"
+    ],
+    "category": {
+      "name": "Tablet"
+    }
+  },
+{
+    "id": 8,
+    "title": "Apple iPad Mini 6 Wi-Fi",
+    "price": 499.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/apple-ipad-mini-pink-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/apple-ipad-mini-pink-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/apple-ipad-mini-pink-3.jpg"
+    ],
+    "category": {
+      "name": "Tablet"
+    }
+  },
+{
+    "id": 9,
+    "title": "Dell Latitude 7320",
+    "price": 1439.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/dell-latitude-7320-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/dell-latitude-7320-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/dell-latitude-7320-3.jpg"
+    ],
+    "category": {
+      "name": "Tablet"
+    }
+  },
+{
+    "id": 10,
+    "title": "Acer Predator Helios 300",
+    "price": 1600.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/acer-predator-helios-300-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/acer-predator-helios-300-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/acer-predator-helios-300-3.jpg"
+    ],
+    "category": {
+      "name": "Laptop"
+    }
+  },
+{
+    "id": 11,
+    "title": "ASUS TUF Gaming",
+    "price": 1650.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/asus-tuf-gaming-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/asus-tuf-gaming-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/asus-tuf-gaming-3.jpg"
+    ],
+    "category": {
+      "name": "Laptop"
+    }
+  },
+{
+    "id": 12,
+    "title": "ASUS ZenBook OLED 13",
+    "price": 1600.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/asus-zenbook-oled-13-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/asus-zenbook-oled-13-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/asus-zenbook-oled-13-3.jpg"
+    ],
+    "category": {
+      "name": "Laptop"
+    }
+  },
+{
+    "id": 13,
+    "title": "Apple MacBook Air 13” M2",
+    "price": 999.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/apple-macbook-air-13-m2-midnight-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/apple-macbook-air-13-m2-midnight-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/10/apple-macbook-air-13-m2-midnight-3.jpg"
+    ],
+    "category": {
+      "name": "Laptop"
+    }
+  },
+{
+    "id": 14,
+    "title": "Apple iPhone 14",
+    "price": 699.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/apple-iphone-14-purple-4.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/apple-iphone-14-blue-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/apple-iphone-14-blue-3.jpg"
+    ],
+    "category": {
+      "name": "Phone"
+    }
+  },
+{
+    "id": 15,
+    "title": "Apple iPhone 13 Mini",
+    "price": 499.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/apple-iphone-13-midnight-5.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/apple-iphone-13-pink-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/apple-iphone-13-pink-3.jpg"
+    ],
+    "category": {
+      "name": "Phone"
+    }
+  },
+{
+    "id": 16,
+    "title": "Asus ZenFone 8",
+    "price": 750.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/asus-zenfone-8-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/asus-zenfone-8-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/asus-zenfone-8-3.jpg"
+    ],
+    "category": {
+      "name": "Phone"
+    }
+  },
+{
+    "id": 17,
+    "title": "OnePlus 9 Pro",
+    "price": 599.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/oneplus-9-pro-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/oneplus-9-pro-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/oneplus-9-pro-3.jpg"
+    ],
+    "category": {
+      "name": "Phone"
+    }
+  },
+{
+    "id": 18,
+    "title": "Asus Pro WS X570",
+    "price": 360.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/asus-pro-ws-x570-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/asus-pro-ws-x570-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/asus-pro-ws-x570-3.jpg"
+    ],
+    "category": {
+      "name": "Hardware"
+    }
+  },
+{
+    "id": 19,
+    "title": "Gigabyte X570S AERO G",
+    "price": 369.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/gigabyte-x570s-aero-g-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/gigabyte-x570s-aero-g-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/gigabyte-x570s-aero-g-3.jpg"
+    ],
+    "category": {
+      "name": "Hardware"
+    }
+  },
+{
+    "id": 20,
+    "title": "MSI B550-A Pro",
+    "price": 160.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/msi-b550-a-pro-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/msi-b550-a-pro-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/msi-b550-a-pro-3.jpg"
+    ],
+    "category": {
+      "name": "Hardware"
+    }
+  },
+{
+    "id": 21,
+    "title": "Gigabyte Z690 Aero G",
+    "price": 260.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/gigabyte-z690-aero-g-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/gigabyte-z690-aero-g-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/gigabyte-z690-aero-g-3.jpg"
+    ],
+    "category": {
+      "name": "Hardware"
+    }
+  },
+{
+    "id": 22,
+    "title": "Bose QuietComfort 45",
+    "price": 305.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/bose-quietcomfort-45-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/bose-quietcomfort-45-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/bose-quietcomfort-45-3.jpg"
+    ],
+    "category": {
+      "name": "Headset"
+    }
+  },
+{
+    "id": 23,
+    "title": "SteelSeries Arctis Prime",
+    "price": 100.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/steelseries-arctis-prime-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/steelseries-arctis-prime-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/steelseries-arctis-prime-3.jpg"
+    ],
+    "category": {
+      "name": "Headset"
+    }
+  },
+{
+    "id": 24,
+    "title": "Sennheiser Momentum 4",
+    "price": 240.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/sennheiser-momentum-4-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/sennheiser-momentum-4-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/sennheiser-momentum-4-3.jpg"
+    ],
+    "category": {
+      "name": "Headset"
+    }
+  },
+{
+    "id": 25,
+    "title": "Razer Opus X Mercury",
+    "price": 70.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/razer-opus-x-mercury-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/razer-opus-x-mercury-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/razer-opus-x-mercury-3.jpg"
+    ],
+    "category": {
+      "name": "Headset"
+    }
+  },
+{
+    "id": 26,
+    "title": "Cobra Rally GT900",
+    "price": 270.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/cobra-rally-gt900-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/cobra-rally-gt900-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/cobra-rally-gt900-3.jpg"
+    ],
+    "category": {
+      "name": "Entertaiment"
+    }
+  },
+{
+    "id": 27,
+    "title": "DualSense",
+    "price": 70.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/dualsense-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/dualsense-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/dualsense-3.jpg"
+    ],
+    "category": {
+      "name": "Entertaiment"
+    }
+  },
+{
+    "id": 28,
+    "title": "Hori Horipad Pro",
+    "price": 60.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/hori-horipad-pro-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/hori-horipad-pro-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/hori-horipad-pro-3.jpg"
+    ],
+    "category": {
+      "name": "Entertaiment"
+    }
+  },
+{
+    "id": 29,
+    "title": "Logitech G29",
+    "price": 370.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/logitech-g29-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/logitech-g29-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/logitech-g29-3.jpg"
+    ],
+    "category": {
+      "name": "Entertaiment"
+    }
+  },
+{
+    "id": 30,
+    "title": "HP Reverb G2",
+    "price": 2300.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/hp-reverb-g2-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/hp-reverb-g2-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/hp-reverb-g2-3.jpg"
+    ],
+    "category": {
+      "name": "Entertaiment"
+    }
+  },
+{
+    "id": 31,
+    "title": "Fujifilm X-Pro3 kit",
+    "price": 2000.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/fujifilm-x-pro3-kit-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/fujifilm-x-pro3-kit-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/fujifilm-x-pro3-kit-3.jpg"
+    ],
+    "category": {
+      "name": "Mirrorless"
+    }
+  },
+{
+    "id": 32,
+    "title": "Fujifilm X-T3 kit",
+    "price": 1300.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/fujifilm-x-t3-kit-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/fujifilm-x-t3-kit-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/fujifilm-x-t3-kit-3.jpg"
+    ],
+    "category": {
+      "name": "Mirrorless"
+    }
+  },
+{
+    "id": 33,
+    "title": "Nikon Z fc kit",
+    "price": 2400.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/nikon-z-fc-kit-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/nikon-z-fc-kit-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/nikon-z-fc-kit-3.jpg"
+    ],
+    "category": {
+      "name": "Mirrorless"
+    }
+  },
+{
+    "id": 34,
+    "title": "Sony Alpha a6600 kit",
+    "price": 1500.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/sony-alpha-a6600-kit-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/sony-alpha-a6600-kit-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/sony-alpha-a6600-kit-3.jpg"
+    ],
+    "category": {
+      "name": "Mirrorless"
+    }
+  },
+{
+    "id": 35,
+    "title": "Panasonic Lumix DC-GH5 II kit",
+    "price": 1200.00,
+    "description": "Curabitur at fermentum purus. Interdum et malesuada fames ac ante ipsum primis in fau cibus. Mauris non nisl interdum, citudin ne que sed, posuere elit. Vivamus ac tincidunt sapien. Aenean nec aliquet enim. Donec at dapibus enim. Integer et tur is vel turpis vehi.",
+    "images": [
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/panasonic-lumix-dc-gh5-ii-kit-1.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/panasonic-lumix-dc-gh5-ii-kit-2.jpg",
+      "https://woodmartcdn-cec2.kxcdn.com/mega-electronics/wp-content/uploads/sites/9/2022/11/panasonic-lumix-dc-gh5-ii-kit-3.jpg"
+    ],
+    "category": {
+      "name": "Mirrorless"
+    }
+  }
+
+]
